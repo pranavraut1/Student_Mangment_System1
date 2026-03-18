@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>View Student</title>
+</head>
+<body>
+
+<h2>Student Details</h2>
+
+<p>First Name: <span th:text="${student.firstName}"></span></p>
+<p>Last Name: <span th:text="${student.lastName}"></span></p>
+<p>Email: <span th:text="${student.email}"></span></p>
+
+<a href="/students">Back</a>
+
+</body>
+</html>
